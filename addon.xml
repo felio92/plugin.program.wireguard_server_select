@@ -1,25 +1,20 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.addon.id" name="Wireguard Server Selector" version="0.0.1" provider-name="Felix Oertel">
+<addon id="plugin.program.wireguard_server_select" name="Wireguard Server Selector" version="0.0.1" provider-name="Felix Oertel">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
   </requires>
+  <extension point="xbmc.python.module" library="libs" />
   <extension point="xbmc.python.pluginsource" library="addon.py">
     <provides>executable</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
     <summary lang="en_GB">Connect to VPN servers through Wireguard from Kodi</summary>
     <description lang="en_GB">Connect to VPN servers using Wireguard, check connectivity within Kodi.</description>
-    <disclaimer lang="en_GB"></disclaimer>
     <platform>all</platform>
     <license>GPL-2.0-or-later</license>
     <source>http://github.com/felio92/plugin.program.wireguard-server-select</source>
-    <news></news>
     <assets>
         <icon>resources/icon.svg</icon>
-        <fanart></fanart>
-        <banner></banner> <!-- optional -->
-        <clearlogo></clearlogo> <!-- optional -->
-        <screenshot></screenshot> <!-- optional, max. 10 -->
     </assets>
   </extension>
 </addon>
